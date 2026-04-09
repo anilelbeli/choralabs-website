@@ -1,0 +1,44 @@
+---
+import Navbar from '../components/Navbar.astro';
+import Hero from '../components/Hero.astro';
+import HowItWorks from '../components/HowItWorks.astro';
+import Services from '../components/Services.astro';
+import Manifesto from '../components/Manifesto.astro';
+import Pricing from '../components/Pricing.astro';
+import Contact from '../components/Contact.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/global.css';
+---
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="ChoraLabs — AI-native digital marketing consultancy based in Budapest. Powered by irgatOS, our cross-channel performance intelligence layer." />
+    <title>ChoraLabs — AI-native performance marketing</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23E8622A'/><text y='22' x='6' font-size='18' font-family='sans-serif' font-weight='bold' fill='white'>C</text></svg>" />
+  </head>
+  <body>
+    <Navbar />
+    <main>
+      <Hero />
+      <HowItWorks />
+      <Services />
+      <Manifesto />
+      <Pricing />
+      <Contact />
+    </main>
+    <Footer />
+
+    <!-- GSAP animations — loaded after DOM -->
+    <script>
+      import { initAnimations } from '../scripts/animations.js';
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initAnimations);
+      } else {
+        initAnimations();
+      }
+    </script>
+  </body>
+</html>

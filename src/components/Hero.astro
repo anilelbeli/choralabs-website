@@ -1,0 +1,132 @@
+---
+---
+<section class="relative min-h-screen flex items-center overflow-hidden" style="padding-top: 64px;">
+  <!-- Background grid lines -->
+  <div class="absolute inset-0 pointer-events-none" aria-hidden="true" style="
+    background-image:
+      linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+    background-size: 60px 60px;
+    mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black 0%, transparent 80%);
+  "></div>
+
+  <!-- Orange radial glow -->
+  <div class="absolute pointer-events-none" aria-hidden="true" style="
+    top: -10%;
+    left: -5%;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(232,98,42,0.08) 0%, transparent 70%);
+    border-radius: 50%;
+  "></div>
+
+  <div class="relative max-w-7xl mx-auto px-6 lg:px-10 w-full py-20 lg:py-32">
+    <div class="max-w-3xl">
+      <!-- Label -->
+      <p class="hero-label text-xs font-semibold uppercase tracking-[0.2em] mb-6" style="color: var(--color-accent); letter-spacing: 0.2em;">
+        AI-native performance marketing
+      </p>
+
+      <!-- Headline -->
+      <h1 class="hero-headline font-bold leading-[1.05] mb-10" style="
+        font-family: var(--font-primary);
+        font-size: clamp(3rem, 8vw, 7rem);
+        letter-spacing: -0.04em;
+        line-height: 1.05;
+      ">
+        <span class="block">Your data knows</span>
+        <span class="block">the answer.</span>
+        <span class="block" style="color: var(--color-accent);">We make it talk.</span>
+      </h1>
+
+      <!-- Terminal window -->
+      <div class="terminal-wrapper mb-8 max-w-2xl" style="
+        background: #0D0D0D;
+        border: 1px solid #2A2A2A;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 24px 64px rgba(0,0,0,0.6), 0 0 0 1px rgba(255,255,255,0.04);
+      ">
+        <!-- Terminal top bar -->
+        <div class="flex items-center gap-2 px-4 py-3" style="background: #161616; border-bottom: 1px solid #2A2A2A;">
+          <span class="w-3 h-3 rounded-full" style="background: #FF5F57;"></span>
+          <span class="w-3 h-3 rounded-full" style="background: #FEBC2E;"></span>
+          <span class="w-3 h-3 rounded-full" style="background: #28C840;"></span>
+          <span class="ml-3 text-xs" style="color: #555; font-family: monospace;">irgatOS — query engine</span>
+        </div>
+
+        <!-- Terminal body -->
+        <div id="terminal-window" class="px-5 py-4" style="min-height: 120px; max-height: 200px; overflow-y: auto;">
+          <div id="terminal-body"></div>
+        </div>
+      </div>
+
+      <!-- Powered by badge -->
+      <div
+        id="irgatos-badge"
+        class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full mb-8 text-xs font-semibold"
+        style="
+          background: rgba(232,98,42,0.12);
+          border: 1px solid rgba(232,98,42,0.3);
+          color: var(--color-accent);
+          opacity: 0;
+          transform: translateY(6px);
+        "
+      >
+        <span>⚡</span>
+        <span>Powered by irgatOS</span>
+      </div>
+
+      <!-- CTA buttons -->
+      <div class="hero-buttons flex flex-wrap gap-4">
+        <a
+          href="#how-it-works"
+          class="ghost-btn-white inline-flex items-center gap-2 px-6 py-3 rounded-md text-sm font-semibold transition-all duration-200"
+          style="border: 1px solid rgba(255,255,255,0.25); color: #fff; background: transparent;"
+        >
+          See how it works ↓
+        </a>
+        <a
+          href="#how-it-works"
+          class="ghost-btn-orange inline-flex items-center gap-2 px-6 py-3 rounded-md text-sm font-semibold transition-all duration-200"
+          style="border: 1px solid rgba(232,98,42,0.5); color: var(--color-accent); background: transparent;"
+        >
+          View irgatOS
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  import { initTerminal } from '../scripts/terminal.js';
+
+  // Run on page load
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initTerminal);
+  } else {
+    initTerminal();
+  }
+
+  // Button hover effects
+  const whiteBtn = document.querySelector('.ghost-btn-white') as HTMLElement;
+  const orangeBtn = document.querySelector('.ghost-btn-orange') as HTMLElement;
+
+  whiteBtn?.addEventListener('mouseenter', () => {
+    whiteBtn.style.background = 'rgba(255,255,255,0.06)';
+    whiteBtn.style.borderColor = 'rgba(255,255,255,0.5)';
+  });
+  whiteBtn?.addEventListener('mouseleave', () => {
+    whiteBtn.style.background = 'transparent';
+    whiteBtn.style.borderColor = 'rgba(255,255,255,0.25)';
+  });
+
+  orangeBtn?.addEventListener('mouseenter', () => {
+    orangeBtn.style.background = 'rgba(232,98,42,0.1)';
+    orangeBtn.style.borderColor = 'rgba(232,98,42,0.8)';
+  });
+  orangeBtn?.addEventListener('mouseleave', () => {
+    orangeBtn.style.background = 'transparent';
+    orangeBtn.style.borderColor = 'rgba(232,98,42,0.5)';
+  });
+</script>

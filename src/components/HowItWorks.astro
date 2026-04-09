@@ -1,0 +1,204 @@
+---
+---
+<section id="how-it-works" class="py-24 lg:py-36 relative overflow-hidden">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <!-- Section heading -->
+    <div class="mb-16 max-w-xl">
+      <p class="section-label text-xs font-semibold uppercase tracking-[0.2em] mb-4" style="color: var(--color-accent);">How it works</p>
+      <h2 class="section-title text-3xl lg:text-5xl font-bold leading-tight" style="letter-spacing: -0.03em;">
+        One query.<br>Every channel.<br>Full clarity.
+      </h2>
+    </div>
+
+    <!-- Dashboard mockup card -->
+    <div
+      id="dashboard-card"
+      class="w-full rounded-xl overflow-hidden"
+      style="
+        background: var(--color-surface);
+        border: 1px solid var(--color-border);
+        box-shadow:
+          0 0 0 1px rgba(232,98,42,0.08),
+          0 0 60px rgba(232,98,42,0.06),
+          0 32px 80px rgba(0,0,0,0.5);
+        opacity: 0;
+      "
+    >
+      <!-- Dashboard header -->
+      <div class="flex items-center justify-between px-6 py-4" style="border-bottom: 1px solid var(--color-border);">
+        <div class="flex items-center gap-3">
+          <div class="w-2 h-2 rounded-full" style="background: var(--color-accent);"></div>
+          <span class="text-xs font-semibold uppercase tracking-wider" style="color: var(--color-muted);">irgatOS · Live Dashboard</span>
+        </div>
+        <div class="flex items-center gap-4 text-xs" style="color: var(--color-muted);">
+          <span>Last sync: <span style="color: var(--color-text);">2 min ago</span></span>
+          <span class="px-2 py-0.5 rounded-full text-xs font-medium" style="background: rgba(40,200,64,0.12); color: #28C840;">● Live</span>
+        </div>
+      </div>
+
+      <!-- Three panels -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 divide-y lg:divide-y-0 lg:divide-x" style="border-color: var(--color-border); divide-color: var(--color-border);">
+
+        <!-- LEFT: Platform list -->
+        <div class="p-6">
+          <p class="text-xs font-semibold uppercase tracking-widest mb-5" style="color: var(--color-muted);">Channels</p>
+          <div class="space-y-3">
+            <!-- Google Ads -->
+            <div class="platform-row flex items-center justify-between py-2 opacity-0" style="border-bottom: 1px solid #1a1a1a;">
+              <div class="flex items-center gap-3">
+                <span class="w-2 h-2 rounded-full flex-shrink-0" style="background: #4285F4;"></span>
+                <span class="text-sm font-medium" style="color: var(--color-text);">Google Ads</span>
+              </div>
+              <span class="platform-num text-sm font-bold tabular-nums" data-target="18432" data-suffix="" style="color: var(--color-accent);">0</span>
+            </div>
+            <!-- Meta Ads -->
+            <div class="platform-row flex items-center justify-between py-2 opacity-0" style="border-bottom: 1px solid #1a1a1a;">
+              <div class="flex items-center gap-3">
+                <span class="w-2 h-2 rounded-full flex-shrink-0" style="background: #1877F2;"></span>
+                <span class="text-sm font-medium" style="color: var(--color-text);">Meta Ads</span>
+              </div>
+              <span class="platform-num text-sm font-bold tabular-nums" data-target="14210" data-suffix="" style="color: var(--color-accent);">0</span>
+            </div>
+            <!-- GA4 -->
+            <div class="platform-row flex items-center justify-between py-2 opacity-0" style="border-bottom: 1px solid #1a1a1a;">
+              <div class="flex items-center gap-3">
+                <span class="w-2 h-2 rounded-full flex-shrink-0" style="background: #F4B400;"></span>
+                <span class="text-sm font-medium" style="color: var(--color-text);">GA4</span>
+              </div>
+              <span class="platform-num text-sm font-bold tabular-nums" data-target="9817" data-suffix="" style="color: var(--color-accent);">0</span>
+            </div>
+            <!-- Adjust -->
+            <div class="platform-row flex items-center justify-between py-2 opacity-0" style="border-bottom: 1px solid #1a1a1a;">
+              <div class="flex items-center gap-3">
+                <span class="w-2 h-2 rounded-full flex-shrink-0" style="background: #E8622A;"></span>
+                <span class="text-sm font-medium" style="color: var(--color-text);">Adjust</span>
+              </div>
+              <span class="platform-num text-sm font-bold tabular-nums" data-target="3201" data-suffix="" style="color: var(--color-accent);">0</span>
+            </div>
+            <!-- TikTok -->
+            <div class="platform-row flex items-center justify-between py-2" >
+              <div class="flex items-center gap-3">
+                <span class="w-2 h-2 rounded-full flex-shrink-0" style="background: #010101; border: 1px solid #555;"></span>
+                <span class="text-sm font-medium" style="color: var(--color-text);">TikTok</span>
+              </div>
+              <span class="platform-num text-sm font-bold tabular-nums" data-target="2172" data-suffix="" style="color: var(--color-accent);">0</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CENTER: Bar chart -->
+        <div class="p-6">
+          <p class="text-xs font-semibold uppercase tracking-widest mb-5" style="color: var(--color-muted);">Conversions by channel</p>
+          <div class="space-y-4">
+            <!-- Bar 1 — Branded Search -->
+            <div>
+              <div class="flex justify-between text-xs mb-1.5" style="color: var(--color-muted);">
+                <span>Branded Search</span>
+                <span style="color: var(--color-text);">38%</span>
+              </div>
+              <div class="w-full rounded-full h-2" style="background: #1a1a1a;">
+                <div class="dash-bar h-2 rounded-full" data-width="38" style="width: 0%; background: linear-gradient(90deg, #E8622A, #FF8C5A);"></div>
+              </div>
+            </div>
+            <!-- Bar 2 — Meta -->
+            <div>
+              <div class="flex justify-between text-xs mb-1.5" style="color: var(--color-muted);">
+                <span>Meta Paid</span>
+                <span style="color: var(--color-text);">29%</span>
+              </div>
+              <div class="w-full rounded-full h-2" style="background: #1a1a1a;">
+                <div class="dash-bar h-2 rounded-full" data-width="29" style="width: 0%; background: linear-gradient(90deg, #CC4E00, #E8622A);"></div>
+              </div>
+            </div>
+            <!-- Bar 3 — Display -->
+            <div>
+              <div class="flex justify-between text-xs mb-1.5" style="color: var(--color-muted);">
+                <span>Display</span>
+                <span style="color: #FF5F57;">20% ↑ cost</span>
+              </div>
+              <div class="w-full rounded-full h-2" style="background: #1a1a1a;">
+                <div class="dash-bar h-2 rounded-full" data-width="20" style="width: 0%; background: linear-gradient(90deg, #552200, #8B3500);"></div>
+              </div>
+            </div>
+            <!-- Bar 4 — TikTok -->
+            <div>
+              <div class="flex justify-between text-xs mb-1.5" style="color: var(--color-muted);">
+                <span>TikTok</span>
+                <span style="color: var(--color-text);">8%</span>
+              </div>
+              <div class="w-full rounded-full h-2" style="background: #1a1a1a;">
+                <div class="dash-bar h-2 rounded-full" data-width="8" style="width: 0%; background: linear-gradient(90deg, #7A3000, #A84400);"></div>
+              </div>
+            </div>
+            <!-- Bar 5 — Organic -->
+            <div>
+              <div class="flex justify-between text-xs mb-1.5" style="color: var(--color-muted);">
+                <span>Organic Search</span>
+                <span style="color: var(--color-text);">5%</span>
+              </div>
+              <div class="w-full rounded-full h-2" style="background: #1a1a1a;">
+                <div class="dash-bar h-2 rounded-full" data-width="5" style="width: 0%; background: linear-gradient(90deg, #3D1A00, #612B00);"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CPA callout -->
+          <div class="mt-6 p-3 rounded-lg" style="background: rgba(232,98,42,0.08); border: 1px solid rgba(232,98,42,0.2);">
+            <p class="text-xs" style="color: var(--color-muted);">Blended CPA</p>
+            <p class="text-2xl font-bold mt-0.5" style="color: var(--color-text); letter-spacing: -0.03em;">€4.12 <span class="text-sm font-normal" style="color: #28C840;">↓ 18%</span></p>
+          </div>
+        </div>
+
+        <!-- RIGHT: Anomaly feed -->
+        <div class="p-6">
+          <p class="text-xs font-semibold uppercase tracking-widest mb-5" style="color: var(--color-muted);">Live anomaly feed</p>
+          <div class="space-y-3">
+            <div class="anomaly-item flex items-start gap-3 p-3 rounded-lg opacity-0" style="background: rgba(255,95,87,0.07); border: 1px solid rgba(255,95,87,0.15);">
+              <span class="w-2 h-2 rounded-full mt-1.5 flex-shrink-0" style="background: #FF5F57;"></span>
+              <div>
+                <p class="text-xs font-semibold" style="color: #FF5F57;">Display CPA spike +34%</p>
+                <p class="text-xs mt-0.5" style="color: var(--color-muted);">Cost up, CVR down — reallocate budget</p>
+              </div>
+            </div>
+            <div class="anomaly-item flex items-start gap-3 p-3 rounded-lg opacity-0" style="background: rgba(232,98,42,0.07); border: 1px solid rgba(232,98,42,0.2);">
+              <span class="w-2 h-2 rounded-full mt-1.5 flex-shrink-0" style="background: var(--color-accent);"></span>
+              <div>
+                <p class="text-xs font-semibold" style="color: var(--color-accent);">Meta CVR drop detected</p>
+                <p class="text-xs mt-0.5" style="color: var(--color-muted);">Creative fatigue signal in EU audience</p>
+              </div>
+            </div>
+            <div class="anomaly-item flex items-start gap-3 p-3 rounded-lg opacity-0" style="background: rgba(40,200,64,0.07); border: 1px solid rgba(40,200,64,0.15);">
+              <span class="w-2 h-2 rounded-full mt-1.5 flex-shrink-0" style="background: #28C840;"></span>
+              <div>
+                <p class="text-xs font-semibold" style="color: #28C840;">Branded Search — opportunity</p>
+                <p class="text-xs mt-0.5" style="color: var(--color-muted);">3.2x lower CPA — scale recommended</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Query prompt -->
+          <div class="mt-6 flex items-center gap-2 p-3 rounded-lg" style="background: #0D0D0D; border: 1px solid #2A2A2A;">
+            <span class="text-xs font-mono" style="color: var(--color-accent);">&gt;</span>
+            <span class="text-xs font-mono" style="color: #555;">Ask irgatOS anything...</span>
+            <span class="ml-auto w-1.5 h-3 rounded-sm" style="background: var(--color-accent); animation: blink2 1s step-end infinite;"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Subtitle -->
+    <p class="section-subtitle mt-10 max-w-xl text-base lg:text-lg" style="color: var(--color-muted); line-height: 1.7;">
+      irgatOS normalizes data from every platform into a single queryable layer. No more spreadsheets. No more guessing.
+    </p>
+  </div>
+</section>
+
+<style>
+  @keyframes blink2 {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+  }
+  .divide-color > * + * {
+    border-color: var(--color-border);
+  }
+</style>

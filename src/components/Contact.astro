@@ -1,0 +1,90 @@
+---
+---
+<section id="contact" class="py-24 lg:py-36 relative overflow-hidden" style="background: var(--color-surface);">
+  <!-- Background glow -->
+  <div class="absolute pointer-events-none" aria-hidden="true" style="
+    bottom: -20%;
+    right: -10%;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(232,98,42,0.07) 0%, transparent 70%);
+    border-radius: 50%;
+  "></div>
+
+  <div class="relative max-w-3xl mx-auto px-6 lg:px-10 text-center">
+    <!-- Heading -->
+    <div class="contact-content mb-4">
+      <p class="text-xs font-semibold uppercase tracking-[0.2em] mb-6" style="color: var(--color-accent);">Get in touch</p>
+      <h2 class="text-3xl lg:text-5xl font-bold mb-4" style="letter-spacing: -0.03em; line-height: 1.1;">
+        Ready to stop guessing?
+      </h2>
+      <p class="text-base lg:text-lg mb-12" style="color: var(--color-muted);">
+        Book a free strategy call. We'll show you irgatOS live.
+      </p>
+    </div>
+
+    <!-- Form row -->
+    <form
+      class="contact-content"
+      onsubmit="handleSubmit(event)"
+    >
+      <div class="flex flex-col sm:flex-row gap-3 mb-6">
+        <input
+          id="contact-email"
+          type="email"
+          placeholder="your@email.com"
+          required
+          class="flex-1 px-5 py-3.5 rounded-lg text-sm outline-none transition-all duration-200 contact-input"
+          style="
+            background: var(--color-bg);
+            border: 1px solid var(--color-border);
+            color: var(--color-text);
+            font-family: var(--font-primary);
+          "
+        />
+        <button
+          type="submit"
+          class="book-btn px-6 py-3.5 rounded-lg text-sm font-semibold whitespace-nowrap transition-all duration-200"
+          style="background: var(--color-accent); color: #fff; font-family: var(--font-primary);"
+        >
+          Book a call
+        </button>
+      </div>
+    </form>
+
+    <!-- Address line -->
+    <p class="contact-content text-sm" style="color: var(--color-muted);">
+      Budapest, Hungary · <a href="mailto:hello@choralabs.com" class="hover:text-white transition-colors" style="color: var(--color-muted);">hello@choralabs.com</a>
+    </p>
+  </div>
+</section>
+
+<script>
+  // Form submission — opens mailto
+  (window as any).handleSubmit = function(e: Event) {
+    e.preventDefault();
+    const emailEl = document.getElementById('contact-email') as HTMLInputElement;
+    const email = emailEl ? emailEl.value : '';
+    window.location.href = `mailto:hello@choralabs.com?subject=Strategy Call Request&body=Hi ChoraLabs, I'd like to book a strategy call. My email: ${email}`;
+  };
+
+  // Input focus glow
+  const input = document.querySelector('.contact-input') as HTMLElement;
+  if (input) {
+    input.addEventListener('focus', () => {
+      input.style.borderColor = 'var(--color-accent)';
+      input.style.boxShadow = '0 0 0 3px rgba(232,98,42,0.12)';
+    });
+    input.addEventListener('blur', () => {
+      input.style.borderColor = 'var(--color-border)';
+      input.style.boxShadow = 'none';
+    });
+  }
+
+  // Button hover
+  const btn = document.querySelector('.book-btn') as HTMLElement;
+  if (btn) {
+    btn.addEventListener('mouseenter', () => { btn.style.background = 'var(--color-accent-hover)'; });
+    btn.addEventListener('mouseleave', () => { btn.style.background = 'var(--color-accent)'; });
+  }
+</script>
